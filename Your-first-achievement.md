@@ -1,8 +1,8 @@
 So you want to make an achievement, great! Lets get started.
-## Step 1
+## Setup
 [Install](https://github.com/dakkhuza/AchivementLoader#installing) the plugin from either [here](https://thunderstore.io/package/dakkhuza/AchievementLoader/) or [here](https://github.com/dakkhuza/AchivementLoader/releases) and add it as a reference in your project.
 
-## Step 2
+## Plugin Boilerplate
 Add a class inside your plugins class that inherits from base achievement, your code might look something like this
 ```C#
 [BepInDependency("com.dakkhuza.plugins.achievementloader")]
@@ -14,7 +14,7 @@ public class SuperCoolPlugin: BaseUnityPlugin
 ```
 Currently this does nothing and because it's not registered and the console will yell at you, so lets do that next.
 
-## Step 3
+## Making it functional
 ```C#
 [BepInDependency("com.dakkhuza.plugins.achievementloader")]
 [BepInPlugin("pluginnamethatviolatesnamescheme", "super cool", "999.999.999")]
@@ -53,7 +53,7 @@ public class SuperCoolPlugin: BaseUnityPlugin
 
 If you compile and launch the game right now, you'll see your new achievement in the logbook!
 
-## Step 4
+## Adding an Unlock
 If you compiled to test that out you may have noticed the description of the achievement displays "ACHIEVEMENT HAS NO UNLOCKABLE DEFINED" instead of a name token. That's no good at all!
 
 This is because the unlock we defined in the [RegisterAchievement] attribute, "Cool.Unlock", isn't in the unlock catalog. So lets fix that now by adding a [CustomUnlock] attribute.
@@ -93,7 +93,7 @@ public class SuperCoolPlugin: BaseUnityPlugin
 }
 ```
 
-## Step 5
+## Triggering the Unlock
 Great! Now we've got the boiler plate finished we can actually write the code that checks if the conditions for unlocking our achievement have been met! There's three main methods you need to know about when making an achievement.
 
 * **OnInstall()**
@@ -132,7 +132,7 @@ public class SuperCoolPlugin: BaseUnityPlugin
 
 If you start a run now the achievement should automatically be given to you!
 
-## Step 6
+## Tokens
 All that's left to do is to add language tokens to the games files for "ACHIEVEMENT_NAME_NAME" and "ACHIEVEMENT_NAME_DESCRIPTION". I would recommend you use R2API's [AssetPlus](https://github.com/risk-of-thunder/R2API/wiki/AssetPlus) module for this since it makes it as easy as placing a .language file in your plugins folder. 
 
 Though not recommend, adding the language tokens to the base games files will also work.
