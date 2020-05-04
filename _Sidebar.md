@@ -4,6 +4,12 @@
 * [Dak.AchievementLoader](Dak.AchievementLoader)
 
 ### [Your first Achievement](https://github.com/dakkhuza/AchivementLoader/wiki/Your-first-achievement)
+* [Setup](https://github.com/dakkhuza/AchivementLoader/wiki/Your-first-achievement#setup)
+* [Plugin Boilerplate](https://github.com/dakkhuza/AchivementLoader/wiki/Your-first-achievement#plugin-boilerplate)
+* [Making it work](https://github.com/dakkhuza/AchivementLoader/wiki/Your-first-achievement#making-it-work)
+* [Adding an Unlock](https://github.com/dakkhuza/AchivementLoader/wiki/Your-first-achievement#adding-an-unlock)
+* [Granting](https://github.com/dakkhuza/AchivementLoader/wiki/Your-first-achievement#granting)
+* [Tokens](https://github.com/dakkhuza/AchivementLoader/wiki/Your-first-achievement#tokens)
 
 ### [Unlockables and You](https://github.com/dakkhuza/AchivementLoader/wiki/Unlockables-and-you)
 * Generic Unlocks
