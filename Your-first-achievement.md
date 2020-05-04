@@ -93,7 +93,7 @@ public class SuperCoolPlugin: BaseUnityPlugin
 }
 ```
 
-## Granting the Achievement
+## Granting
 Great! Now we've got the boiler plate finished we can actually write the code that checks if the conditions for unlocking our achievement have been met! There's three main methods you need to know about when making an achievement.
 
 * **OnInstall()**
