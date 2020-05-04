@@ -16,3 +16,5 @@
 * Item Unlocks
 * Survivor Unlocks
 * Artifact Unlocks
+
+### [Overrides](https://github.com/dakkhuza/AchivementLoader/wiki/Overriding-vanilla-achievements)
