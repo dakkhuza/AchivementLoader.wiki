@@ -1,3 +1,1 @@
-* Home
- * Contents
- * 
+* [Home](https://github.com/dakkhuza/AchivementLoader/wiki)
