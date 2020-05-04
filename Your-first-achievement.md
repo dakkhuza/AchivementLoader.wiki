@@ -14,7 +14,7 @@ public class SuperCoolPlugin: BaseUnityPlugin
 ```
 Currently this does nothing and because it's not registered and the console will yell at you, so lets do that next.
 
-## Making it functional
+## Making it work
 ```C#
 [BepInDependency("com.dakkhuza.plugins.achievementloader")]
 [BepInPlugin("pluginnamethatviolatesnamescheme", "super cool", "999.999.999")]
