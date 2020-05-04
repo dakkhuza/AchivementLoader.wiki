@@ -1,1 +1,1 @@
-* [Home](https://github.com/dakkhuza/AchivementLoader/wiki)
+[Home](https://github.com/dakkhuza/AchivementLoader/wiki)
