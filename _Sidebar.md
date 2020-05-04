@@ -1,8 +1,8 @@
-#[Home](https://github.com/dakkhuza/AchivementLoader/wiki)
+# [Home](https://github.com/dakkhuza/AchivementLoader/wiki)
 
-#[Your first Achievement](https://github.com/dakkhuza/AchivementLoader/wiki/Your-first-achievement)
+# [Your first Achievement](https://github.com/dakkhuza/AchivementLoader/wiki/Your-first-achievement)
 
-#[Unlockables and You](https://github.com/dakkhuza/AchivementLoader/wiki/Unlockables-and-you)
+# [Unlockables and You](https://github.com/dakkhuza/AchivementLoader/wiki/Unlockables-and-you)
 * Generic Unlocks
 * Item Unlocks
 * Survivor Unlocks
