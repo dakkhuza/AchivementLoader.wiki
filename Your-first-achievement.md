@@ -3,7 +3,7 @@ So you want to make an achievement, great! Lets get started.
 [Install](https://github.com/dakkhuza/AchivementLoader#installing) the plugin from either [here](https://thunderstore.io/package/dakkhuza/AchievementLoader/) or [here](https://github.com/dakkhuza/AchivementLoader/releases) and add it as a reference in your project.
 
 ## Plugin Boilerplate
-Add a class inside your plugins class that inherits from base achievement, your code might look something like this
+Add a class inside your plugins class that inherits from base achievement (If you're adding a lot of achievements, it may be a good idea to split them up into separate files), your code might look something like this
 ```C#
 [BepInDependency("com.dakkhuza.plugins.achievementloader")]
 [BepInPlugin("pluginnamethatviolatesnamescheme", "super cool", "999.999.999")]
