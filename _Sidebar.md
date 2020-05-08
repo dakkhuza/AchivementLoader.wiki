@@ -10,6 +10,7 @@
 * [Adding an Unlock](https://github.com/dakkhuza/AchivementLoader/wiki/Your-first-achievement#adding-an-unlock)
 * [Granting](https://github.com/dakkhuza/AchivementLoader/wiki/Your-first-achievement#granting)
 * [Tokens](https://github.com/dakkhuza/AchivementLoader/wiki/Your-first-achievement#tokens)
+* [Icons](https://github.com/dakkhuza/AchivementLoader/wiki/Your-first-achievement#icons)
 
 ### [Unlockables and You](https://github.com/dakkhuza/AchivementLoader/wiki/Unlockables-and-you)
 * Generic Unlocks
