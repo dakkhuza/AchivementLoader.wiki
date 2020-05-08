@@ -132,10 +132,24 @@ public class SuperCoolPlugin: BaseUnityPlugin
 
 If you start a run now the achievement should automatically be given to you!
 
-## Tokens
-All that's left to do is to add language tokens to the games files for "ACHIEVEMENT_NAME_NAME" and "ACHIEVEMENT_NAME_DESCRIPTION". I would recommend you use R2API's [AssetPlus](https://github.com/risk-of-thunder/R2API/wiki/AssetPlus) module for this since it makes it as easy as placing a .language file in your plugins folder. 
+## Tokens & Icons
+All that's left now is some visual polish, name tokens and icons. The name tokens are auto generated in full caps by the loader, all you need to do is add files for the tokens in the format ACHIEVEMENT_IDENTIFIER_NAME and ACHIEVEMENT_IDENTIFIER_DESCRIPTION.
+
+I would recommend you use R2API's [AssetPlus](https://github.com/risk-of-thunder/R2API/wiki/AssetPlus) module for this since it makes it as easy as placing a .language file in your plugins folder. 
 
 Though not recommend, adding the language tokens to the base games files will also work.
+
+## Icons
+
+**IMPORTANT** 
+Achievement icon names are currently auto generated in the format texIdentifierIcon! If you don't have your icon in this format it __will not load__!
+
+1. Set up and add your [asset bundle](https://github.com/risk-of-thunder/R2Wiki/wiki/Custom-Item-Creation#resourcesapi-1) to your project. When you're making the asset bundle keep in mind that the default location for achievement icons is "Assets/AchievementIcons", however this can be overridden.
+1. Once you have that, you'll need to add a class to your project and have it inherit from CustomAchievementAttribute
+1. Implement the class and fill out the ```ProviderPrefix``` to be the provider prefix you made when you set up your asset bundle. 
+1. If you built your asset bundle with your icons in a location other than "Assets/AchievementIcons" you'll want to override the ```Path``` property as well. If they have an extension other than ".png", override "Extension" to match that.
+1. Finally, make sure your plugin is loading the [AssetAPI](https://github.com/risk-of-thunder/R2API/blob/master/R2API/ResourcesAPI.cs) from R2API, i.e. ```[R2APISubmoduleDependency(nameof(ResourcesAPI))]```.
+
 
 And that's all! You should now have a working achievement.
 
