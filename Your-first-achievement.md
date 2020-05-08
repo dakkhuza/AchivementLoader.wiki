@@ -148,6 +148,7 @@ Achievement icon names are currently auto generated in the format texIdentifierI
 1. Once you have that, you'll need to add a class to your project and have it inherit from CustomAchievementAttribute
 1. Implement the class and fill out the ```ProviderPrefix``` to be the provider prefix you made when you set up your asset bundle. 
 1. If you built your asset bundle with your icons in a location other than "Assets/AchievementIcons" you'll want to override the ```Path``` property as well. If they have an extension other than ".png", override "Extension" to match that.
+1. Replace all of your ```RegisterAchievement``` attributes with your newly created class.
 1. Finally, make sure your plugin is loading the [AssetAPI](https://github.com/risk-of-thunder/R2API/blob/master/R2API/ResourcesAPI.cs) from R2API, i.e. ```[R2APISubmoduleDependency(nameof(ResourcesAPI))]```.
 
 
