@@ -4,14 +4,20 @@ AchievementLoader is a very basic RoR2 plugin that patches the way the game load
 AchievementLoader has two main components "Dak.AchievementLoader" which contains the core patching functions and "Dak.AchievementLoader.CustomAchievement" which contains the attributes used to mark a custom achievement.
 
 ## Dak.AchievementLoader.CustomAchievement
-This namespace has two classes in it, used to create custom achievements
+This namespace has three classes in it, used to create custom achievements
+* CustomAchievementAttribute
 * CustomUnlockable
 * OverrideAchievement
+
+### CustomAchievementAttribute
+This is an abstract class that your mod can inherit that will allow it to load custom achievement icons using the AssetAPI from R2API.
+
+[More Info](https://github.com/dakkhuza/AchivementLoader/wiki/Your-first-achievement)
 
 ### CustomUnlockable
 This class is used to specify a custom unlockable, which is required to have the description load correctly in the logbook. This is also used to lock a item, character, skill, skin or artifact behind the achievement.
 
-[More Info](https://github.com/dakkhuza/AchivementLoader/wiki/Overriding-vanilla-achievements)
+[More Info](https://github.com/dakkhuza/AchivementLoader/wiki/Unlockables-and-you)
 
 ### OverrideAchievement
 This class is used to override a vanilla achievement with a custom one.
