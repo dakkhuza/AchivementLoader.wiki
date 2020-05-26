@@ -146,13 +146,13 @@ Though not recommend, adding the language tokens to the base games files will al
 ## Icons
 
 **IMPORTANT** 
-Achievement icon names are currently auto generated in the format texIdentifierIcon! If you don't have your icon in this format it __will not load__!
+Achievement icon names are currently auto generated in the format tex**Identifier**Icon! If you don't have your icon in this format it __will not load__!
 
-1. Set up and add your [asset bundle](https://github.com/risk-of-thunder/R2Wiki/wiki/Custom-Item-Creation#resourcesapi-1) to your project. When you're making the asset bundle keep in mind that the default location for achievement icons is "Assets/AchievementIcons", however this can be overridden.
+1. Set up and add your [asset bundle](https://github.com/risk-of-thunder/R2Wiki/wiki/Custom-Item-Creation#resourcesapi-1) to your project. When you're making the asset bundle keep in mind that the default location for achievement icons is "Assets/AchievementIcons", however this can be overridden later if you wish to put it in a different folder.
 1. Once you have that, you'll need to add a class to your project and have it inherit from CustomAchievementAttribute
 1. Implement the class and fill out the ```ProviderPrefix``` to be the provider prefix you made when you set up your asset bundle. 
 1. If you built your asset bundle with your icons in a location other than "Assets/AchievementIcons" you'll want to override the ```Path``` property as well. If they have an extension other than ".png", override "Extension" to match that.
-1. Replace all of your ```RegisterAchievement``` attributes with your newly created class.
+1. Replace all of your ```RegisterAchievement``` attributes with your newly created attribute.
 1. Finally, make sure your plugin is loading the [AssetAPI](https://github.com/risk-of-thunder/R2API/blob/master/R2API/ResourcesAPI.cs) from R2API, i.e. ```[R2APISubmoduleDependency(nameof(ResourcesAPI))]```.
 
 
