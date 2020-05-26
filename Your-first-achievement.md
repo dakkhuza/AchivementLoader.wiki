@@ -2,7 +2,7 @@ So you want to make an achievement, great! Lets get started.
 ## Setup
 [Install](https://github.com/dakkhuza/AchivementLoader#installing) the plugin from either [here](https://thunderstore.io/package/dakkhuza/AchievementLoader/) or [here](https://github.com/dakkhuza/AchivementLoader/releases) and add it as a reference in your project.
 
-**IMPORTANT**
+![Important!](http://dakkhuza.com/images/Importobot_jump.gif)**IMPORTANT**![Important!](http://dakkhuza.com/images/Importobot_jump.gif)
 
 If you're planning on adding icons, make sure you read [Adding an Icon](https://github.com/dakkhuza/AchivementLoader/wiki/Your-first-achievement#icons) first!
 
@@ -145,7 +145,8 @@ Though not recommend, adding the language tokens to the base games files will al
 
 ## Icons
 
-**IMPORTANT** 
+![Important!](http://dakkhuza.com/images/Importobot_jump.gif)**IMPORTANT** ![Important!](http://dakkhuza.com/images/Importobot_jump.gif)
+
 Achievement icon names are currently auto generated in the format tex**Identifier**Icon! If you don't have your icon in this format it __will not load__!
 
 1. Set up and add your [asset bundle](https://github.com/risk-of-thunder/R2Wiki/wiki/Custom-Item-Creation#resourcesapi-1) to your project. When you're making the asset bundle keep in mind that the default location for achievement icons is "Assets/AchievementIcons", however this can be overridden later if you wish to put it in a different folder.
