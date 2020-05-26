@@ -1,7 +1,7 @@
 ### [Home](https://github.com/dakkhuza/AchivementLoader/wiki)
 * [Contents](https://github.com/dakkhuza/AchivementLoader/wiki#contents)
 * [Dak.AchievementLoader.CustomAchievement](https://github.com/dakkhuza/AchivementLoader/wiki#dakachievementloadercustomachievement)
-* [Dak.AchievementLoader](Dak.AchievementLoader)
+* [Dak.AchievementLoader](https://github.com/dakkhuza/AchivementLoader/wiki#dakachievementloader)
 
 ### [Your first Achievement](https://github.com/dakkhuza/AchivementLoader/wiki/Your-first-achievement)
 * [Setup](https://github.com/dakkhuza/AchivementLoader/wiki/Your-first-achievement#setup)
