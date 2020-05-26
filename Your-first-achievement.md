@@ -7,7 +7,7 @@ So you want to make an achievement, great! Lets get started.
 If you're planning on adding icons, make sure you read [Adding an Icon](https://github.com/dakkhuza/AchivementLoader/wiki/Your-first-achievement#icons) first!
 
 ## Plugin Boilerplate
-Add a class inside your plugins class that inherits from base achievement (If you're adding a lot of achievements, it may be a good idea to split them up into separate files), your code might look something like this
+Add a class inside your plugins class that inherits from base achievement, your code might look something like this
 ```C#
 [BepInDependency("com.dakkhuza.plugins.achievementloader")]
 [BepInPlugin("plugin.name.that.violates.name.scheme", "super cool", "999.999.999")]
