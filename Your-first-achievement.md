@@ -16,6 +16,10 @@ public class SuperCoolPlugin: BaseUnityPlugin
    public class CoolAchievement : BaseAchievement {}
 }
 ```
+**Note!**
+
+Your achievements don't have to be sub-classes of your plugin, you can place them anywhere and you should split them up if you are planning on adding many achievements or achievements with complex logic.
+
 Currently this does nothing and because it's not registered and the console will yell at you, so lets do that next.
 
 ## Making it work
