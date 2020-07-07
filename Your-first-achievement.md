@@ -152,7 +152,9 @@ Though not recommend, adding the language tokens to the base games files will al
 ![Important!](http://dakkhuza.com/images/Importobot_jump.gif)**IMPORTANT** ![Important!](http://dakkhuza.com/images/Importobot_jump.gif)
 
 * Achievement icon names are currently auto generated in the format tex**Identifier**Icon! If you don't have your icon in this format it __will not load__!
-* **Make sure the texture type of your icon is set to "Sprite (2D and UI)**
+* **Make sure the texture type of your icon is set to "Sprite (2D and UI)"**
+
+Now, on to how to actually add an icon.
 
 1. Set up and add your [asset bundle](https://github.com/risk-of-thunder/R2Wiki/wiki/Custom-Item-Creation#resourcesapi-1) to your project. When you're making the asset bundle keep in mind that the default location for achievement icons is "Assets/AchievementIcons", however this can be overridden later if you wish to put it in a different folder. 
 1. Once you have that, you'll need to add a class to your project and have it inherit from CustomAchievementAttribute
