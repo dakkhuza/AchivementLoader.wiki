@@ -6,7 +6,7 @@
 ### [API Breakdown](https://github.com/dakkhuza/AchivementLoader)
 * [CustomAchievementAttribute](https://github.com/dakkhuza/AchivementLoader)
 * [CustomUnlockable](https://github.com/dakkhuza/AchivementLoader)
-* ]OverrideAchievement](https://github.com/dakkhuza/AchivementLoader)
+* [OverrideAchievement](https://github.com/dakkhuza/AchivementLoader)
 
 ### [Your first Achievement](https://github.com/dakkhuza/AchivementLoader/wiki/Your-first-achievement)
 * [Setup](https://github.com/dakkhuza/AchivementLoader/wiki/Your-first-achievement#setup)
